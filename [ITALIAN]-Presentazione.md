@@ -4,7 +4,7 @@ HomeAutomation è un software di automazione sviluppato interamente da Marco Rea
 
 HomeAutomation è un software progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
 
-Il software (open-source) permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non significa che non si potrà integrare con altri sistemi, quali ad esempio Hue, Z-Wave, Sonoff, prese wireless varie. Aggiungere plug-in ad HomeAutomation è semplice, veloce ed alla portata di tutti i C# developers.
+Il software open source permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non significa che non si potrà integrare con altri sistemi, quali ad esempio Hue, Z-Wave, Sonoff, prese wireless varie. Aggiungere plug-in ad HomeAutomation è semplice, veloce ed alla portata di tutti i C# developers.
 
 
 
