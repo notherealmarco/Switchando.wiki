@@ -1,6 +1,6 @@
 # Benvenuti su HomeAutomation v4!
 
-HomeAutomation è un software di automazione sviluppato interamente da Marco Realacci, che inizialmente voleva pilotare una ledstrip RGB dell'IKEA.
+HomeAutomation è un software di automazione sviluppato interamente da Marco Realacci, inizialmente voleva pilotare una ledstrip RGB dell'IKEA.
 
 HomeAutomation è un software progettato per girare su Raspberry Pi (al momento tutti i Pi sono supportati).
 
