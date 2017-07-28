@@ -4,12 +4,12 @@ HomeAutomation è un software di automazione sviluppato interamente da Marco Rea
 
 HomeAutomation è un software progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
 
-Il software open source permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non significa che non si potrà integrare con altri sistemi, quali ad esempio Hue, Z-Wave, Sonoff, prese wireless varie. Aggiungere plug-in ad HomeAutomation è semplice, veloce ed alla portata di tutti i C# developers.
+Il software open source permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non esclude il supporto per altri sistemi, quali ad esempio: Hue, Z-Wave, Sonoff, prese wireless varie. Aggiungere plug-in ad HomeAutomation è semplice, veloce ed alla portata di tutti i C# developers.
 
 
 
 # Come funziona
-Il software è stato concepito per rendere l'automatizzare una casa più semplice che mai; per questo non sarà presente un'unica centralina alla quale collegare tutti gli apparati (luci, relé, persiane elettriche), ma è possibile collegare infiniti* Raspberry Pi per semplificare la costruzione dell'impianto elettrico.
+Il software è stato concepito per rendere l'automazione di una casa più semplice che mai; per questo non sarà presente un'unica centralina alla quale collegare tutti gli apparati (luci, relé, persiane elettriche), ma è possibile collegare infiniti* Raspberry Pi per semplificare la costruzione dell'impianto elettrico.
 
 > *Né la RAM né il DHCP sono infiniti.
 
@@ -46,15 +46,15 @@ Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, i
 # Guida all'avvio
 #### Avviare il Server
 
-<pre>sudo pigpiod Inizializza la libreria pigpio
-mono "HomeAutomation 4.X Server.exe" avvia il software.</pre>
+<pre>sudo pigpiod #Inizializza la libreria pigpio
+mono "HomeAutomation 4.X Server.exe" #avvia il software</pre>
 
 #### Configurazione ed avvio del Raspi-Client
 Modificare il file "raspi-client.config" scrivendo il nome del Raspi-Client e l'IP (locale) del Server separati da chiocciola, ad esempio:
 
 <code>RaspiClient3@192.168.1.114</code>
 
-Una volta configurato, il Raspi-Client è pronto ad essere avviato:
+Una volta configurato, il Raspi-Client è pronto per essere avviato:
 
 <pre>sudo pigpiod
 mono "HomeAutomation 4.X Raspi-Client.exe"</pre>
