@@ -9,12 +9,12 @@ Il software open source permette l'automazione di un'intera abitazione utilizzan
 
 
 # Come funziona
-Il software è stato concepito per rendere l'automazione di una casa più semplice che mai; per questo non sarà presente un'unica centralina alla quale collegare tutti gli apparati (luci, relé, persiane elettriche), ma è possibile collegare infiniti* Raspberry Pi per semplificare la costruzione dell'impianto elettrico.
+Il software è stato concepito per rendere l'automazione di una casa più semplice che mai; per questo non sarà presente un'unica centralina alla quale collegare tutti gli apparati (luci, relé, persiane elettriche), ma è possibile collegare infiniti* Raspberry Pi e altre schede simili grazie all'API pubblica per semplificare la costruzione dell'impianto elettrico.
 
 > *Né la RAM né il DHCP sono infiniti.
 
 <br />
-Il software prevede un'unità principale, il "Server", che gestisce tutte le connessioni con le altre unità Raspberry Pi nell'abitazione, i "Raspi-Client".
+Il software prevede un'unità principale, il "Server", che gestisce tutte le connessioni con le altre unità Raspberry Pi nell'abitazione, i "Raspi-Client"; quest'ultimo verrà collegato a tutti gli apparati.
 
 > N.B. Il Server contiene anche il Raspi-Client, perciò non c'è bisogno di dedicare un Raspberry Pi solo ed esclusivamente per gestire la rete, il Server può anche essere collegato a un qualsiasi apparato.
 
@@ -24,7 +24,7 @@ Sia Server che Raspi-Client possono essere connessi via Wi-Fi, ma in caso di seg
 ### Come comunicano tra di loro
 Server e Raspi-Client sono in grado di comunicare tra di loro tramite un protocollo basato su messaggi UTF-16 inviati tramite una connessione TCP/IP sulla porta interna 2345.
 
-Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server richiede un IP che non cambia, e le porte 80 (interfaccia web) e 8080 (api HTTP) aperte verso l'esterno per poter controllare la casa da remoto.
+Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server richiede un IP che non cambia, e le porte 80 (interfaccia web per browser) e 8080 (api HTTP) aperte verso l'esterno per poter controllare la casa da remoto.
 
 # Domande frequenti
 
@@ -32,8 +32,11 @@ Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server
 
 Assolutamente no, l'API REST permette lo sviluppo di un client a proprio piacimento.
 
-L'API TCP invece è accessibile solo a livello locale e permette una comunicazione molto più rapida, ottima per creare le proprie luci psichedeliche con una striscia a LED RGB.
+L'API TCP invece è accessibile solo a livello di rete locale e permette una comunicazione molto più rapida di quella HTTP (compatibile anche con SSL per una maggiore sicurezza), ottima per creare le proprie luci psichedeliche con una striscia a LED RGB.
 
+> Come configuro l'HTTPS per l'API?
+
+Puoi usare un qualsiasi server (come Apache o NGINX) per il reverse-proxy sulla porta locale HTTP 8080.
 
 # Come installare e configurare HomeAutomation
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
@@ -44,15 +47,19 @@ Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, i
 * Scaricare il client web ufficiale e copiarlo nella directory di apache2 (di default: /var/www/html)
 
 # Guida all'avvio
-#### Avviare il Server
+#### Configurazione del server
+
+Modificare il file "password.txt" scrivendo al suo interno la password scelta da inserire in tutti gli altri dispositivi per stabilire la connessione.
+
+#### Avvio del server
 
 <pre>sudo pigpiod #Inizializza la libreria pigpio
 mono "HomeAutomation 4.X Server.exe" #avvia il software</pre>
 
 #### Configurazione ed avvio del Raspi-Client
-Modificare il file "raspi-client.config" scrivendo il nome del Raspi-Client e l'IP (locale) del Server separati da chiocciola, ad esempio:
+Modificare il file "raspi-client.config" scrivendo il nome del Raspi-Client, l'IP (locale) e la password del Server separati da chiocciola, ad esempio:
 
-<code>RaspiClient3@192.168.1.114</code>
+<code>RaspiClient3@192.168.1.114@mypasswordisnot1234</code>
 
 Una volta configurato, il Raspi-Client è pronto per essere avviato:
 
