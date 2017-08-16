@@ -1,1 +1,1 @@
-<table><column></column></table>
+<table><column>a</column></table>
