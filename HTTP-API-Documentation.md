@@ -54,31 +54,105 @@ This API allows you to control every RGB light in HomeAutomation.
 * Dimm the light
 
 ### Change color
-<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&R=<b>R</b>&G=<b>G</b>&B=<b>B</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&objname=<b>objname</b>&R=<b>R</b>&G=<b>G</b>&B=<b>B</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
+| objname       | Name of the light |String |
 | R, G and B    | RGB values    |Byte |
 | Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
 | Password      | Server's password |String |
 
 ### Set color from name
-<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&color=<b>color</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&objname=<b>objname</b>&color=<b>color</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
+| objname       | Name of the light |String |
 | Color         | Name of the color (English only for OB1RC1, other versions supports custom names) |String |
 | Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
 | Password      | Server's password |String |
 
 ### Dimm the light
-<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&percentage=<b>dimm_percentage</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&objname=<b>objname</b>&percentage=<b>dimm_percentage</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
+| objname       | Name of the light |String |
 |dimm_percentage| Percentage of dimming (for example 40 means 40%), returns 100% on every color change |Byte |
 | Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
 | Password      | Server's password |String |
 
+### Set on / off
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&objname=<b>objname</b>&switch=<b>status</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the light |String |
+| Status        | true for on, false for off |Boolean |
+| Password      | Server's password |String |
+
+## W Lights API
+This API allows you to control every W light (or any PWM single-channel device) in HomeAutomation.
+
+### API methods
+* Change brightness (PWM duty-cycle)
+* Set on / off
+* Dimm the light (useless, works like RGB's one)
+
+### Change brightness
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_w&objname=<b>objname</b>&W=<b>brightness</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the light |String |
+| brightness    | Brightness (from 0 to 255) |Byte |
+| Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
+| Password      | Server's password |String |
+
+### Set on / off
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_w&objname=<b>objname</b>&switch=<b>status</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the light |String |
+| Status        | true for on, false for off |Boolean |
+| Password      | Server's password |String |
+
+## Relay's API
+This API allows you to switch on and off a relay
+
+### Set on / off
+<code><b>server-ip</b>:<b>port</b>/api?interface=relay&objname=<b>objname</b>&switch=<b>status</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the relay |String |
+| Status        | true for on, false for off |Boolean |
+| Password      | Server's password |String |
+
+## Buttons's API
+This API allows you to switch on and off remote buttons on non-Raspberry Pi platforms (such as Arduino or ESP8266)
+
+### API methods
+* Click a button
+* Switch (on / off) a switch button
+
+### Click a button
+<code><b>server-ip</b>:<b>port</b>/api?interface=button&objname=<b>objname</b>&switch=true&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the button |String |
+| Password      | Server's password |String |
+
+### Switch a switch button
+<code><b>server-ip</b>:<b>port</b>/api?interface=switch_button&objname=<b>objname</b>&switch=<b>status</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the switch |String |
+| Status        | true for on, false for off |Boolean |
+| Password      | Server's password |String |
 
 # WORK IN PROGRESS
