@@ -5,7 +5,7 @@ With this API you can create your own client with your own UI to control HomeAut
 
 # How it works
 
-This API is based on HTTP/GET requests, every request is following this format: <code><b>http/https</b>://<b>server-ip</b>:<b>port</b>/api?interface=<b>sub API*</b>&<b>method and parameters</b></code>
+This API is based on HTTP/GET requests, every request is following this format: <code><b>http/https</b>://<b>server-ip</b>:<b>port</b>/api?interface=<b>sub API*</b>& <b>method and parameters</b></code>
 
 *This API is organized in different sub APIs (or modules), every module has got his own methods (you can lean more about the structure by visiting the %work in progress% page).
 
@@ -34,16 +34,16 @@ This API is the only one who (for now) is not using the format of the other requ
 * Get all the connected Raspi-Client
 
 ### Get rooms
-<b>server-ip</b>:<b>port</b>/api?get=rooms&password=<b>password</b>
+<code><b>server-ip</b>:<b>port</b>/api?get=rooms&password=<b>password</b></code>
 
 ### Get devices
-<b>server-ip</b>:<b>port</b>/api?get=devices&password=<b>password</b>
+<code><b>server-ip</b>:<b>port</b>/api?get=devices&password=<b>password</b></code>
 
 ### Get switchable devices
-<b>server-ip</b>:<b>port</b>/api?get=switchabledevices&password=<b>password</b>
+<code><b>server-ip</b>:<b>port</b>/api?get=switchabledevices&password=<b>password</b></code>
 
 ### Get Raspi-Clients
-<b>server-ip</b>:<b>port</b>/api?get=clients&password=<b>password</b>
+<code><b>server-ip</b>:<b>port</b>/api?get=clients&password=<b>password</b></code>
 
 ## RGB Lights API
 This API allows you to control every RGB light in HomeAutomation.
@@ -54,7 +54,7 @@ This API allows you to control every RGB light in HomeAutomation.
 * Dimm the light
 
 ### Change color
-<b>server-ip</b>:<b>port</b>/api?interface=light_rgb&R=<b>R</b>&G=<b>G</b>&B=<b>B</b>&dimmer=<b>dimmer</b>&password=<b>password</b>
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&R=<b>R</b>&G=<b>G</b>&B=<b>B</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
