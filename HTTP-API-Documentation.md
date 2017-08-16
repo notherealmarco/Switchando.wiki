@@ -5,7 +5,7 @@ With this API you can create your own client with your own UI to control HomeAut
 
 # How it works
 
-This API is based on HTTP/GET requests, every request is following this format: [http/https]://[server-ip]:[port]/api?interface=[sub API*]&[method and parameters]
+This API is based on HTTP/GET requests, every request is following this format: <<http/https>>://<<server-ip>>:<<port>>/api?interface=<<sub API*>>&<<method and parameters>>
 
 *This API is organized in different sub APIs (or modules), every module has got his own methods (you can lean more about the structure by visiting the %work in progress% page).
 
@@ -34,16 +34,16 @@ This API is the only one who (for now) is not using the format of the other requ
 * Get all the connected Raspi-Client
 
 ### Get rooms
-[server-ip]:[port]/api?get=rooms&password=[password]
+<<server-ip>>:<<port>>/api?get=rooms&password=<<password>>
 
 ### Get devices
-[server-ip]:[port]/api?get=devices&password=[password]
+<<server-ip>>:<<port>>/api?get=devices&password=<<password>>
 
 ### Get switchable devices
-[server-ip]:[port]/api?get=switchabledevices&password=[password]
+<<server-ip>>:<<port>>/api?get=switchabledevices&password=<<password>>
 
 ### Get Raspi-Clients
-[server-ip]:[port]/api?get=clients&password=[password]
+<<server-ip>>:<<port>>/api?get=clients&password=<<password>>
 
 ## RGB Lights API
 This API allows you to control every RGB light in HomeAutomation.
@@ -54,7 +54,7 @@ This API allows you to control every RGB light in HomeAutomation.
 * Dimm the light
 
 ### Change color
-[server-ip]:[port]/api?interface=light_rgb&R=[R]&G=[G]&B=[B]&dimmer=[dimmer]&password=[password]
+<<server-ip>>:<<port>>/api?interface=light_rgb&R=<<R>>&G=<<G>>&B=<<B>>&dimmer=<<dimmer>>&password=<<password>>
 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
@@ -63,10 +63,10 @@ This API allows you to control every RGB light in HomeAutomation.
 | Password      | Server's password |String |
 
 ### Get devices
-[server-ip]:[port]/api?get=devices
+<<server-ip>>:<<port>>/api?get=devices
 
 ### Get switchable devices
-[server-ip]:[port]/api?get=switchabledevices
+<<server-ip>>:<<port>>/api?get=switchabledevices
 
 
 ## WORKINPROGRESS
