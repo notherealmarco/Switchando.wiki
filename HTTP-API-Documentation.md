@@ -1,5 +1,72 @@
-#HomeAutomation 4.5 HTTP API
+# HomeAutomation 4.5 HTTP API
 
 HomeAutomation's API provides you full control to HomeAutomation Server.
+With this API you can create your own client with your own UI to control HomeAutomation.
 
-##WORKINPROGRESS
+# How it works
+
+This API is based on HTTP/GET requests, every request is following this format: <http/https>://<server-ip>:<port>/api?interface=<sub API*>&<method and parameters>
+
+*This API is organized in different sub APIs (or modules), every module has got his own methods (you can lean more about the structure by visiting the %work in progress% page).
+
+# Index
+
+Thease are all the modules's API
+
+* Get data API
+* RGB Lights API
+* W (PWM single channel) Lights API
+* Relays API
+* Buttons API (for remote buttons only, please look at the %remoterelay% page)
+* Configuration API
+
+## Get data API
+
+This module provides you all the data of the Server, like for example the current color of an RGB light, or if a relay is on or off.
+All the data are provided in JSON.
+
+### API methods
+This API is the only one who (for now) is not using the format of the other requests.
+
+* Get all the rooms with all the HomeAutomation device's data
+* Get all the HomeAutomation device's data (without rooms)
+* Get all the HomeAutomation switchable device's (devices that can be switched on and off) data (without rooms)
+* Get all the connected Raspi-Client
+
+### Get rooms
+<server-ip>:<port>/api?get=rooms&password=<password>
+
+### Get devices
+<server-ip>:<port>/api?get=devices&password=<password>
+
+### Get switchable devices
+<server-ip>:<port>/api?get=switchabledevices&password=<password>
+
+### Get Raspi-Clients
+<server-ip>:<port>/api?get=clients&password=<password>
+
+## RGB Lights API
+This API allows you to control every RGB light in HomeAutomation.
+
+### API methods
+* Change RGB color
+* Set on / off
+* Dimm the light
+
+### Change color
+<server-ip>:<port>/api?interface=light_rgb&R=<R>&G=<G>&B=<B>&dimmer=<dimmer>&password=<password>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| R, G and B    | RGB values    |Byte |
+| Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
+| Password      | Server's password |String |
+
+### Get devices
+<server-ip>:<port>/api?get=devices
+
+### Get switchable devices
+<server-ip>:<port>/api?get=switchabledevices
+
+
+## WORKINPROGRESS
