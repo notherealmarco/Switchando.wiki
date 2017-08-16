@@ -124,7 +124,7 @@ N.B. I comandi vocali sono implementati in inglese e senza AI, pertanto l'API de
 collegato);
 * Select the room (selezionare la stanza dove si troverà l'apparato (per il raggruppamento nell'interfaccia grafica)).
 
-# Configurare un pulsante od un interruttore
+# Configurare un pulsante o un interruttore
 
 Una volta creato l'interruttore (o pulsante) è possibile aggiungere al pulsate degli apparati aggiunti in precedenza in modo che essi verranno comandati alla pressione del pulsante.
 
