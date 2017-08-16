@@ -5,7 +5,7 @@ With this API you can create your own client with your own UI to control HomeAut
 
 # How it works
 
-This API is based on HTTP/GET requests, every request is following this format: <<http/https>>://<<server-ip>>:<<port>>/api?interface=<<sub API*>>&<<method and parameters>>
+This API is based on HTTP/GET requests, every request is following this format: <b>http/https</b>://<b>server-ip</b>:<b>port</b>/api?interface=<b>sub API*</b>&<b>method and parameters</b>
 
 *This API is organized in different sub APIs (or modules), every module has got his own methods (you can lean more about the structure by visiting the %work in progress% page).
 
@@ -34,16 +34,16 @@ This API is the only one who (for now) is not using the format of the other requ
 * Get all the connected Raspi-Client
 
 ### Get rooms
-<<server-ip>>:<<port>>/api?get=rooms&password=<<password>>
+<b>server-ip</b>:<b>port</b>/api?get=rooms&password=<b>password</b>
 
 ### Get devices
-<<server-ip>>:<<port>>/api?get=devices&password=<<password>>
+<b>server-ip</b>:<b>port</b>/api?get=devices&password=<b>password</b>
 
 ### Get switchable devices
-<<server-ip>>:<<port>>/api?get=switchabledevices&password=<<password>>
+<b>server-ip</b>:<b>port</b>/api?get=switchabledevices&password=<b>password</b>
 
 ### Get Raspi-Clients
-<<server-ip>>:<<port>>/api?get=clients&password=<<password>>
+<b>server-ip</b>:<b>port</b>/api?get=clients&password=<b>password</b>
 
 ## RGB Lights API
 This API allows you to control every RGB light in HomeAutomation.
@@ -54,7 +54,7 @@ This API allows you to control every RGB light in HomeAutomation.
 * Dimm the light
 
 ### Change color
-<<server-ip>>:<<port>>/api?interface=light_rgb&R=<<R>>&G=<<G>>&B=<<B>>&dimmer=<<dimmer>>&password=<<password>>
+<b>server-ip</b>:<b>port</b>/api?interface=light_rgb&R=<b>R</b>&G=<b>G</b>&B=<b>B</b>&dimmer=<b>dimmer</b>&password=<b>password</b>
 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
@@ -63,10 +63,10 @@ This API allows you to control every RGB light in HomeAutomation.
 | Password      | Server's password |String |
 
 ### Get devices
-<<server-ip>>:<<port>>/api?get=devices
+<b>server-ip</b>:<b>port</b>/api?get=devices
 
 ### Get switchable devices
-<<server-ip>>:<<port>>/api?get=switchabledevices
+<b>server-ip</b>:<b>port</b>/api?get=switchabledevices
 
 
 ## WORKINPROGRESS
