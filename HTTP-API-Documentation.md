@@ -62,11 +62,23 @@ This API allows you to control every RGB light in HomeAutomation.
 | Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
 | Password      | Server's password |String |
 
-### Get devices
-<b>server-ip</b>:<b>port</b>/api?get=devices
+### Set color from name
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&color=<b>color</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
 
-### Get switchable devices
-<b>server-ip</b>:<b>port</b>/api?get=switchabledevices
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Color         | Name of the color (English only for OB1RC1, other versions supports custom names) |String |
+| Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
+| Password      | Server's password |String |
+
+### Dimm the light
+<code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&percentage=<b>dimm_percentage</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+|dimm_percentage| Percentage of dimming (for example 40 means 40%), returns 100% on every color change |Byte |
+| Dimmer        | Fade animation's duration (can be 0) |Unsinged Int32 |
+| Password      | Server's password |String |
 
 
-## WORKINPROGRESS
+# WORK IN PROGRESS
