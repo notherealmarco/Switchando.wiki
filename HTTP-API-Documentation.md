@@ -96,9 +96,16 @@ This API allows you to control every RGB light in HomeAutomation.
 | FriendlyNames | Aliases of the name |Sting[] |
 | Description   | What the devices is/do in real life |String |
 | Switch        | Is the device on or off? |Boolean |
-| ObjectType    | What device is (e.g. an RGB light or a relay) |Integer |
-| PinR        | Red GPIO pin |Unsigned Int32 |
-| PinR        | Red GPIO pin |Unsigned Int32 |
+| ObjectType    | What device is (e.g. a light or a relay) (lights are 0) |Integer |
+| LightType     | What light is (ObjectType is the same for all the lights) (RGB is 0) |Integer |
+| PinR          | Red GPIO pin    |Unsigned Int32 |
+| PinG          | Green GPIO pin  |Unsigned Int32 |
+| PinB          | Blue GPIO pin   |Unsigned Int32 |
+| ValueR        | Red RGB value   |Unsigned Int32 |
+| ValueG        | Green RGB value |Unsigned Int32 |
+| ValueB        | Blue RGB value  |Unsigned Int32 |
+| Brightness    | % of brightness (returns 100% on every color change) |Unsigned Int32 |
+| ClientName    | Raspi-Client's name |String |
 
 ### API methods
 * Change RGB color
@@ -147,6 +154,21 @@ This API allows you to control every RGB light in HomeAutomation.
 ## W Lights API
 This API allows you to control every W light (or any PWM single-channel device) in HomeAutomation.
 
+### JSON structure
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the device  |String |
+| FriendlyNames | Aliases of the name |Sting[] |
+| Description   | What the devices is/do in real life |String |
+| Switch        | Is the device on or off? |Boolean |
+| ObjectType    | What device is (e.g. a light or a relay) (lights are 0) |Integer |
+| LightType     | What light is (ObjectType is the same for all the lights) (W lights are 1) |Integer |
+| Pin           | GPIO pin    |Unsigned Int32 |
+| Value         | PWM value (brightness from 0 to 255)   |Unsigned Int32 |
+| Brightness    | % of brightness (returns 100% on every value change) |Unsigned Int32 |
+| ClientName    | Raspi-Client's name |String |
+
 ### API methods
 * Change brightness (PWM duty-cycle)
 * Set on / off
@@ -174,6 +196,18 @@ This API allows you to control every W light (or any PWM single-channel device) 
 ## Relay's API
 This API allows you to switch on and off a relay
 
+### JSON structure
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the device  |String |
+| FriendlyNames | Aliases of the name |Sting[] |
+| Description   | What the devices is/do in real life |String |
+| Eanbled       | Is the relay on or off? |Boolean |
+| ObjectType    | What device is (e.g. a light or a relay) (relays are 2) |Integer |
+| Pin           | GPIO pin    |Unsigned Int32 |
+| ClientName    | Raspi-Client's name |String |
+
 ### Set on / off
 <code><b>server-ip</b>:<b>port</b>/api?interface=relay&objname=<b>objname</b>&switch=<b>status</b>&password=<b>password</b></code>
 
@@ -185,6 +219,33 @@ This API allows you to switch on and off a relay
 
 ## Buttons's API
 This API allows you to switch on and off remote buttons on non-Raspberry Pi platforms (such as Arduino or ESP8266)
+
+### Button JSON structure
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the device  |String |
+| ObjectType    | What device is (e.g. a light or a relay) (buttons are 4) |Integer |
+| Pin           | GPIO pin    |Unsigned Int32 |
+| ClientName    | Raspi-Client's name |String |
+| IsRemote      | Is the button on a Raspi-Client (false) or on a non-Raspberry Pi board (true)? |Boolean |
+| Commands      | Execute API commands on every click |String[] |
+| Objects       | Switch on and off any switchable device |ISwitchableDevices[] |
+
+Remember that if IsRemote is true, ClientName will always be "local".
+
+### Switch button JSON structure
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the device  |String |
+| ObjectType    | What device is (e.g. a light or a relay) (buttons are 4) |Integer |
+| Pin           | GPIO pin    |Unsigned Int32 |
+| ClientName    | Raspi-Client's name |String |
+| IsRemote      | Is the button on a Raspi-Client (false) or on a non-Raspberry Pi board (true)? |Boolean |
+| CommandsOn    | Execute API commands on every switch on |String[] |
+| CommandsOff   | Execute API commands on every switch off |String[] |
+| Objects       | Switch on and off any switchable device |ISwitchableDevices[] |
 
 ### API methods
 * Click a button
