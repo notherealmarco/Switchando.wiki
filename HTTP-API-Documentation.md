@@ -13,7 +13,7 @@ This API is based on HTTP/GET requests, every request is following this format: 
 
 Thease are all the modules's API
 
-* Get data API
+* [Get data API](HTTP-API-Documentation#get-data-api)
 * RGB Lights API
 * W (PWM single channel) Lights API
 * Relays API
