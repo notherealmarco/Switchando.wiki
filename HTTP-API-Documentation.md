@@ -239,7 +239,7 @@ Remember that if IsRemote is true, ClientName will always be "local".
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
 | Name          | Name of the device  |String |
-| ObjectType    | What device is (e.g. a light or a relay) (buttons are 4) |Integer |
+| ObjectType    | What device is (e.g. a light or a relay) (switch buttons are 5) |Integer |
 | Pin           | GPIO pin    |Unsigned Int32 |
 | ClientName    | Raspi-Client's name |String |
 | IsRemote      | Is the button on a Raspi-Client (false) or on a non-Raspberry Pi board (true)? |Boolean |
