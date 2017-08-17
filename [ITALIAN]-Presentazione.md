@@ -22,7 +22,7 @@ Il software prevede un'unità principale, il "Server", che gestisce tutte le con
 Sia Server che Raspi-Client possono essere connessi via Wi-Fi, ma in caso di segnale debole possono verificarsi rallentamenti causati da disconnessioni improvvise dei Raspberry dalla rete, pertanto è consigliabile che il Server venga connesso via cavo.
 
 ### Come comunicano tra di loro
-Server e Raspi-Client sono in grado di comunicare tra di loro tramite un protocollo basato su messaggi UTF-16 inviati tramite una connessione TCP/IP sulla porta interna 2345.
+Server e Raspi-Client sono in grado di comunicare tra di loro tramite un protocollo basato su messaggi UTF-8 inviati tramite una connessione TCP/IP sulla porta interna 2345.
 
 Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server richiede un IP che non cambia, e le porte 80 (interfaccia web per browser) e 8080 (api HTTP) aperte verso l'esterno per poter controllare la casa da remoto.
 
