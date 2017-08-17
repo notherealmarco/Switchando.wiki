@@ -36,17 +36,69 @@ This API is the only one who (for now) is not using the format of the other requ
 ### Get rooms
 <code><b>server-ip</b>:<b>port</b>/api?get=rooms&password=<b>password</b></code>
 
+Room[] json data:
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the room    |String |
+| FriendlyNames | Aliases of the name |Sting[] |
+| Objects       | Devices in the room (see the next paragraph) |IObject[] |
+| Hidden        | Tells to the client if a room should be shown |Boolean |
+
 ### Get devices
 <code><b>server-ip</b>:<b>port</b>/api?get=devices&password=<b>password</b></code>
+
+IObject json data:
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the device  |String |
+| FriendlyNames | Aliases of the name |Sting[] |
+| Description   | What the devices is/do in real life |String |
+| ObjectType    | What device is (e.g. an RGB light or a relay) |Integer |
+
+Remember that every device has got his own properties, thease are the properties that every device has got.
 
 ### Get switchable devices
 <code><b>server-ip</b>:<b>port</b>/api?get=switchabledevices&password=<b>password</b></code>
 
+ISwitchableObject json data:
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the device  |String |
+| FriendlyNames | Aliases of the name |Sting[] |
+| Description   | What the devices is/do in real life |String |
+| Switch        | Is the device on or off? |Boolean |
+| ObjectType    | What device is (e.g. an RGB light or a relay) |Integer |
+
+Remember that every device has got his own properties, thease are the properties that every device has got, and a ISwitchableObject can be parsed into an IObject.
+
 ### Get Raspi-Clients
 <code><b>server-ip</b>:<b>port</b>/api?get=clients&password=<b>password</b></code>
 
+Client json data:
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the Raspi-Client |String |
+| PigpioID      | ID of pigpio library (is always 0) |Unsigned Int32 |
+| Connected     | Is the Raspi-Client online? |Boolean |
+
 ## RGB Lights API
 This API allows you to control every RGB light in HomeAutomation.
+
+### JSON structure
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| Name          | Name of the device  |String |
+| FriendlyNames | Aliases of the name |Sting[] |
+| Description   | What the devices is/do in real life |String |
+| Switch        | Is the device on or off? |Boolean |
+| ObjectType    | What device is (e.g. an RGB light or a relay) |Integer |
+| PinR        | Red GPIO pin |Unsigned Int32 |
+| PinR        | Red GPIO pin |Unsigned Int32 |
 
 ### API methods
 * Change RGB color
