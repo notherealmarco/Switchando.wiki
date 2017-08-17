@@ -93,7 +93,7 @@ Rendiamo lo script eseguibile:
 
 Infine configuriamo lo script per essere avviato:
 
-<code>update-rc.d superscript defaults</code>
+<code>update-rc.d boothomeautomation defaults</code>
 
 N.B. Tutti i comandi devono essere eseguiti da root (oppure tramite sudo).
 
