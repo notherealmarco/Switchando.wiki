@@ -17,7 +17,7 @@ These are all the modules's API
 * RGB Lights API
 * W (PWM single channel) Lights API
 * Relays API
-* Buttons API (for remote buttons only, please look at the %remoterelay% page)
+* Buttons API (for remote buttons only, please look at the _remoterelay_ page)
 * Configuration API
 
 ## Get data API
