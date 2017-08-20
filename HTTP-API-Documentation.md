@@ -7,7 +7,7 @@ With this API you can create your own client with your own UI to control HomeAut
 
 This API is based on HTTP/GET requests, every request is following this format: <code><b>http/https</b>://<b>server-ip</b>:<b>port</b>/api?interface=<b>{sub API and methods}</b></code>
 
-*This API is organized in different sub APIs (or modules), every module has got his own methods (you can lean more about the structure by visiting the %work in progress% page).
+*This API is organized in different sub APIs (or modules), every module has got his own methods (you can learn more about the structure by visiting the %work in progress% page).
 
 # Index
 
