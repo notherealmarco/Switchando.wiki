@@ -11,7 +11,7 @@ This API is based on HTTP/GET requests, every request is following this format: 
 
 # Index
 
-Thease are all the modules's API
+These are all the modules's API
 
 * [Get data API](HTTP-API-Documentation#get-data-api)
 * RGB Lights API
