@@ -15,14 +15,14 @@ The protocol by default is HTTP, read the _how to create an SSL certificate_ pag
 
 These are all the modules's API
 
-* [Get data API](HTTP-API-Documentation#get-data-api)
+* [GET data API](HTTP-API-Documentation#get-data-api)
 * RGB Lights API
 * W (PWM single channel) Lights API
 * Relays API
 * Buttons API (for remote buttons only, please look at the _remoterelay_ page)
 * Configuration API
 
-## Get data API
+## GET data API
 
 This module provides you all the data of the Server, like for example the current color of an RGB light, or if a relay is on or off.
 All the data are provided in JSON.
@@ -35,7 +35,7 @@ This API is the only one who (for now) is not using the format of the other requ
 * Get all the HomeAutomation switchable device's (devices that can be switched on and off) data (without rooms)
 * Get all the connected Raspi-Client
 
-### Get rooms
+### Rooms
 <code><b>server-ip</b>:<b>port</b>/api?get=rooms&password=<b>password</b></code>
 
 Room json data:
@@ -47,7 +47,7 @@ Room json data:
 | Objects       | Devices in the room (see the next paragraph) |IObject[] |
 | Hidden        | Tells to the client if a room should be shown |Boolean |
 
-### Get devices
+### Devices
 <code><b>server-ip</b>:<b>port</b>/api?get=devices&password=<b>password</b></code>
 
 IObject json data:
@@ -61,7 +61,7 @@ IObject json data:
 
 Remember that every device has got his own properties, thease are the properties that every device has got.
 
-### Get switchable devices
+### Switchable devices
 <code><b>server-ip</b>:<b>port</b>/api?get=switchabledevices&password=<b>password</b></code>
 
 ISwitchableObject json data:
@@ -76,7 +76,7 @@ ISwitchableObject json data:
 
 Remember that every device has got his own properties, thease are the properties that every device has got, and a ISwitchableObject can be parsed into an IObject.
 
-### Get Raspi-Clients
+### Raspi-Clients
 <code><b>server-ip</b>:<b>port</b>/api?get=clients&password=<b>password</b></code>
 
 Client json data:
