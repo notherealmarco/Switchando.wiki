@@ -36,7 +36,7 @@ This API is the only one who (for now) is not using the format of the other requ
 ### Get rooms
 <code><b>server-ip</b>:<b>port</b>/api?get=rooms&password=<b>password</b></code>
 
-Room[] json data:
+Room json data:
 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
