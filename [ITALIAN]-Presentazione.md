@@ -34,9 +34,10 @@ Assolutamente no, l'API REST permette lo sviluppo di un client a proprio piacime
 
 L'API TCP invece è accessibile solo a livello di rete locale e permette una comunicazione molto più rapida di quella HTTP (compatibile anche con SSL per una maggiore sicurezza), ottima per creare le proprie luci psichedeliche con una striscia a LED RGB.
 
-> Come configuro l'HTTPS per l'API?
+> Come lo faccio funzionare tramite HTTPS?
 
 Puoi usare un qualsiasi server (come Apache o NGINX) per il reverse-proxy sulla porta locale HTTP 8080.
+Per una guida su come fare _visualizza questa pagina_.
 
 # Come installare e configurare HomeAutomation
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
