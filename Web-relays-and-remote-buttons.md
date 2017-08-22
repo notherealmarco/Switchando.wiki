@@ -18,3 +18,6 @@ Switch off the web relay event:
 <code>http://webrelay-ip/HomeAutomation/<b>web relay's ID</b>/on</code>
 
 Remember that switch on and off commands will be sent from HomeAutomation Server.
+
+# Remote buttons
+To implement remote buttons, look at the [HTTP API Documentation](HTTP-API-Documentation).
