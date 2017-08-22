@@ -5,8 +5,10 @@ A web relay is a relay that works with non-Raspberry Pi devices.
 Just implement the following HTTP API on your non-Raspberry or use a pre made code.
 
 # Premade codes
+                | download and tutorial | Developer |
+| ------------- | ------------- |-----|
 |Sonoff sketch|not available yet|Dev name|
-
+|Coming soon|||
 
 # API Events:
 ### Successfully connected to WiFi
