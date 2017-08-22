@@ -47,6 +47,16 @@ Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, i
 * Installare la libreria pigpio.
 * Scaricare il client web ufficiale e copiarlo nella directory di apache2 (di default: /var/www/html)
 
+# Funzioni da aggiungere
+* Antifurto con codice o impronta digitale da smartphone
+* Supporto a Telegram per log e notifiche (dalla versione OB1RC2)
+* Timer e scheduler (per esempio accendere le luci del giardino automaticamente dalle 19:00 alle 06:30)
+* Sensori di temperatura e umidità sia GPIO che remoti tramite API con grafici nell'app
+* Documentazione su Raspi-Client in modo da poterlo ricreare per altre piattaforme
+
+# Errori
+* non conosciuto
+
 # Guida all'avvio
 #### Configurazione del server
 
@@ -124,6 +134,10 @@ N.B. I comandi vocali sono implementati in inglese e senza AI, pertanto l'API de
 * Select the Raspi-Client (selezionare uno dei Raspi-Client (local è quello integrato nel Server) dove l'apparato è stato 
 collegato);
 * Select the room (selezionare la stanza dove si troverà l'apparato (per il raggruppamento nell'interfaccia grafica)).
+
+#### Aggiungere relé ed interruttori remoti
+Per aggiungere relé ed interruttori remoti utilizzando schede non Raspberry Pi o in generale non supportate da Raspi-Client, guarda [questa pagina](Web-relays-and-remote-buttons) dopo aver aggiunto un relé web dall'interfaccia della configurazione.
+
 
 # Configurare un pulsante o un interruttore
 
