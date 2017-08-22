@@ -19,7 +19,7 @@ These are all the modules's API
 * [RGB Lights API](HTTP-API-Documentation#rgb-lights-api)
 * [W (PWM single channel) Lights API](HTTP-API-Documentation#w-lights-api)
 * [Relays API](HTTP-API-Documentation#relays-api)
-* [Buttons API (for remote buttons only, please look at the _remoterelay_ page)](HTTP-API-Documentation#buttonss-api)
+* [Buttons API (for remote buttons only, please look at the [remote relay](Web-relays-and-remote-buttons) page)](HTTP-API-Documentation#buttonss-api)
 * [Configuration API](HTTP-API-Documentation#configuration-api)
 
 ## GET data API
