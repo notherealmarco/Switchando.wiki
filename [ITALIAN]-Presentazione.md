@@ -15,7 +15,7 @@ Il software è stato concepito per rendere l'automazione di una casa più sempli
 
 <br />
 Il software prevede un'unità principale, il "Server", che gestisce tutte le connessioni con le altre unità Raspberry Pi nell'abitazione, i "Raspi-Client"; quest'ultimo verrà collegato a tutti gli apparati.
-
+<br />
 > N.B. Il Server contiene anche il Raspi-Client, perciò non c'è bisogno di dedicare un Raspberry Pi solo ed esclusivamente per gestire la rete, il Server può anche essere collegato a un qualsiasi apparato.
 
 #
