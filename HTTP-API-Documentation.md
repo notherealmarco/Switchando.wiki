@@ -270,4 +270,167 @@ Remember that if IsRemote is true, ClientName will always be "local".
 | Status        | true for on, false for off |Boolean |
 | Password      | Server's password |String |
 
+## Configuration API
+This API allows you to create new HomeAutomation devices.
+
+### API methods
+* Add a new room
+* Remove a room (with all the devices in it)
+* Add an RGB light
+* Add a W light
+* Add a relay
+* Add a remote web relay (like Sonoff, ESP8266, Arduino)
+* Add a button
+* Add a switchable device to a button
+* Add an API command to a button
+* Add a switch button
+* Add a switchable device to a switch button
+* Add an API command to a switch button
+* Remove a device
+
+### Add a new room
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addroom=<b>objname</b>&setfriendlynames=<b>friendlynames</b>&hiddenroom=<b>hiddenroom</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the room |String |
+| friendlynames | Aliases of the name (separated by comma [,]) |String |
+| hiddenroom    | Tells to the client if a room should be shown or hidden |Boolean |
+| Password      | Server's password |String |
+
+### Remove a room
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&removeroom=<b>objname</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the room to remove |String |
+| Password      | Server's password |String |
+
+### Add a new RGB light
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addlightrgb=<b>objname</b>&setfriendlynames=<b>friendlynames</b>&description=<b>description</b>&addpinr=<b>Pin R</b>&addping=<b>Pin G</b>&addpinb=<b>Pin B</b>&client=<b>raspi-client</b>&room=<b>room</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the light |String |
+| friendlynames | Aliases of the name (separated by comma [,]) |String |
+| description   | What the device is / does (shown in json) |String |
+| Pin R | RGB R GPIO pin |Unsigned Int32 |
+| Pin G | RGB G GPIO pin |Unsigned Int32 |
+| Pin B | RGB B GPIO pin |Unsigned Int32 |
+| raspi-client | Name of the Raspi-Client |String |
+| room | Name of the room |String |
+| Password      | Server's password |String |
+
+### Add a new W light
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addlightw=<b>objname</b>&setfriendlynames=<b>friendlynames</b>&description=<b>description</b>&addpin=<b>pin</b>&client=<b>raspi-client</b>&room=<b>room</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the light |String |
+| friendlynames | Aliases of the name (separated by comma [,]) |String |
+| description   | What the device is / does (shown in json) |String |
+| pin | GPIO pin |Unsigned Int32 |
+| raspi-client | Name of the Raspi-Client |String |
+| room | Name of the room |String |
+| Password      | Server's password |String |
+
+### Add a new relay
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addrelay=<b>objname</b>&setfriendlynames=<b>friendlynames</b>&description=<b>description</b>&addpin=<b>pin</b>&client=<b>raspi-client</b>&room=<b>room</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the relay |String |
+| friendlynames | Aliases of the name (separated by comma [,]) |String |
+| description   | What the device is / does (shown in json) |String |
+| pin | GPIO pin |Unsigned Int32 |
+| raspi-client | Name of the Raspi-Client |String |
+| room | Name of the room |String |
+| Password      | Server's password |String |
+
+### Add a new web relay
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addwebrelay=<b>objname</b>&id=<b>id</b>&setfriendlynames=<b>friendlynames</b>&description=<b>description</b>&room=<b>room</b>&createbutton=<b>button type</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the relay |String |
+| id | ID of the web relay (so you can change objname without flashing the code again) |String |
+| friendlynames | Aliases of the name (separated by comma [,]) |String |
+| description   | What the device is / does (shown in json) |String |
+| room | Name of the room |String |
+| button type | Add also a remote button linked to the web relay (it can be "none", "button" or "switch_buitton") |String|
+| Password      | Server's password |String |
+
+
+### Add a new button
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addbutton=<b>objname</b>&addpin=<b>pin</b>&room=<b>room</b>&client=<b>raspi-client</b>&remote=<b>remote button</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the button |String |
+| pin | GPIO pin (if it's a remote button don't put this parameter) |Unsigned Int32 |
+| room | Name of the room |String |
+| remote button | Is the button on a Raspi-Client's GPIO or remote (like web relay) |Boolean |
+| raspi-client | Name of the Raspi-Client (must be "local" if remote button is true) |String |
+| Password      | Server's password |String |
+
+### Add a device to a button
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&buttonaddobject=<b>objname</b>&object=<b>device name</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the button |String |
+| device name | Name of the switchable device to add | String |
+| Password      | Server's password |String |
+
+### Add an API command to a button
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&buttonaddcommand=<b>objname</b>&command=<b>command</b>&password=<b>password</b></code>
+
+Remember that you can put "%EmulatedSwitchStatus%" on the command, it will be replaced with "true" and "false" alternately.
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the button |String |
+| command | API command to add | String |
+| Password      | Server's password |String |
+
+
+### Add a new switch button
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addswitchbutton=<b>objname</b>&addpin=<b>pin</b>&room=<b>room</b>&client=<b>raspi-client</b>&remote=<b>remote button</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the switch button |String |
+| pin | GPIO pin (if it's a remote button don't put this parameter) |Unsigned Int32 |
+| room | Name of the room |String |
+| remote button | Is the button on a Raspi-Client's GPIO or remote (like web relay) |Boolean |
+| raspi-client | Name of the Raspi-Client (must be "local" if remote button is true) |String |
+| Password      | Server's password |String |
+
+### Add a device to a switch button
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&switchbuttonaddobject=<b>objname</b>&object=<b>device name</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the switch button |String |
+| device name | Name of the switchable device to add | String |
+| Password      | Server's password |String |
+
+### Add an API command to a switch button
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&switchbuttonaddcommand=<b>objname</b>&command=<b>command</b>&type=<b>type</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the button |String |
+| command | API command to add | String |
+| type | Execute the command on switch on (put "on") or on switch off (put "off") | String |
+| Password      | Server's password |String |
+
+### Remove a device
+<code><b>server-ip</b>:<b>port</b>/api?interface=configuration&removeobject=<b>objname</b>&password=<b>password</b></code>
+
+| Parameter     | Description   |Type |
+| ------------- | ------------- |-----|
+| objname       | Name of the object to remove |String |
+| Password      | Server's password |String |
+
 # WORK IN PROGRESS
