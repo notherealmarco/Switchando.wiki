@@ -6,7 +6,7 @@ Just implement the following HTTP API on your non-Raspberry or use a pre made co
 
 # Premade codes
 |Sonoff sketch|not available yet|Dev name|
-|Coming soon|||
+
 
 # API Events:
 ### Successfully connected to WiFi
