@@ -7,9 +7,14 @@ Just implement the following HTTP API on your non-Raspberry.
 events:
 ### Successfully connected to WiFi
 Make a web request to the server's HTTP API:
-<code>server-ip:port/interface=web_relay&online=<b>web relay's ID</b>@local IP address&password=<b>password</b>
+<code>server-ip:port/interface=web_relay&online=<b>web relay's ID</b>@local IP address&password=<b>password</b></code>
 
 ### Switch on
-When 
+Switch on the web relay event:
+<code>http://webrelay-ip/HomeAutomation/<b>web relay's ID</b>/on</code>
 
-<code>server-ip:port/interface=web_relay&online=<b>web relay's ID</b>@local IP address&password=<b>password</b>
+### Switch off
+Switch off the web relay event:
+<code>http://webrelay-ip/HomeAutomation/<b>web relay's ID</b>/on</code>
+
+Remember that switch on and off commands will be sent from HomeAutomation Server.
