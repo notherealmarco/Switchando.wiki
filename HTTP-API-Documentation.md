@@ -16,11 +16,11 @@ The protocol by default is HTTP, read the _how to create an SSL certificate_ pag
 These are all the modules's API
 
 * [GET data API](HTTP-API-Documentation#get-data-api)
-* RGB Lights API
-* W (PWM single channel) Lights API
-* Relays API
-* Buttons API (for remote buttons only, please look at the _remoterelay_ page)
-* Configuration API
+* [RGB Lights API](HTTP-API-Documentation#rgb-lights-api)
+* [W (PWM single channel) Lights API](HTTP-API-Documentation#w-lights-api)
+* [Relays API](HTTP-API-Documentation#relays-api)
+* [Buttons API (for remote buttons only, please look at the _remoterelay_ page)](HTTP-API-Documentation#buttonss-api)
+* [Configuration API](HTTP-API-Documentation#configuration-api)
 
 ## GET data API
 
@@ -30,10 +30,10 @@ All the data are provided in JSON.
 ### API methods
 This API is the only one who (for now) is not using the format of the other requests.
 
-* Get all the rooms with all the HomeAutomation device's data
-* Get all the HomeAutomation device's data (without rooms)
-* Get all the HomeAutomation switchable device's (devices that can be switched on and off) data (without rooms)
-* Get all the connected Raspi-Client
+* [Get all the rooms with all the HomeAutomation device's data](HTTP-API-Documentation#rooms)
+* [Get all the HomeAutomation device's data without rooms](HTTP-API-Documentation#devices)
+* [Get all the HomeAutomation switchable device's (devices that can be switched on and off) data](HTTP-API-Documentation#switchable-devices)
+* [Get all the connected Raspi-Client](HTTP-API-Documentation#raspi-clients)
 
 ### Rooms
 <code><b>server-ip</b>:<b>port</b>/api?get=rooms&password=<b>password</b></code>
@@ -110,9 +110,9 @@ This API allows you to control every RGB light in HomeAutomation.
 | ClientName    | Raspi-Client's name |String |
 
 ### API methods
-* Change RGB color
-* Set on / off
-* Dimm the light
+* [Change RGB color](HTTP-API-Documentation#change-color)
+* [Set on / off](HTTP-API-Documentation#set-color-from-name)
+* [Dimm the light](HTTP-API-Documentation#dimm-the-light)
 
 ### Change color
 <code><b>server-ip</b>:<b>port</b>/api?interface=light_rgb&objname=<b>objname</b>&R=<b>R</b>&G=<b>G</b>&B=<b>B</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
@@ -172,9 +172,9 @@ This API allows you to control every W light (or any PWM single-channel device) 
 | ClientName    | Raspi-Client's name |String |
 
 ### API methods
-* Change brightness (PWM duty-cycle)
-* Set on / off
-* Dimm the light (useless, works like RGB's one)
+* [Change brightness (PWM duty-cycle)](HTTP-API-Documentation#change-brightness)
+* [Set on / off](HTTP-API-Documentation#set-on--off-1)
+* Dimm the light (a bit useless, works like RGB's one)
 
 ### Change brightness
 <code><b>server-ip</b>:<b>port</b>/api?interface=light_w&objname=<b>objname</b>&W=<b>brightness</b>&dimmer=<b>dimmer</b>&password=<b>password</b></code>
@@ -250,8 +250,8 @@ Remember that if IsRemote is true, ClientName will always be "local".
 | Objects       | Switch on and off any switchable device |ISwitchableDevices[] |
 
 ### API methods
-* Click a button
-* Switch (on / off) a switch button
+* [Click a button](HTTP-API-Documentation#click-a-button)
+* [Switch (on / off) a switch button](HTTP-API-Documentation#switch-a-switch-button)
 
 ### Click a button
 <code><b>server-ip</b>:<b>port</b>/api?interface=button&objname=<b>objname</b>&switch=true&password=<b>password</b></code>
@@ -274,19 +274,19 @@ Remember that if IsRemote is true, ClientName will always be "local".
 This API allows you to create new HomeAutomation devices.
 
 ### API methods
-* Add a new room
-* Remove a room (with all the devices in it)
-* Add an RGB light
-* Add a W light
-* Add a relay
-* Add a remote web relay (like Sonoff, ESP8266, Arduino)
-* Add a button
-* Add a switchable device to a button
-* Add an API command to a button
-* Add a switch button
-* Add a switchable device to a switch button
-* Add an API command to a switch button
-* Remove a device
+* [Add a new room](HTTP-API-Documentation#add-a-new-room)
+* [Remove a room (with all the devices in it)](HTTP-API-Documentation#remove-a-room)
+* [Add an RGB light](HTTP-API-Documentation#add-a-new-rgb-light)
+* [Add a W light](HTTP-API-Documentation#add-a-new-w-light)
+* [Add a relay](HTTP-API-Documentation#add-a-new-relay)
+* [Add a remote web relay (like Sonoff, ESP8266, Arduino)](HTTP-API-Documentation#add-a-new-web-relay)
+* [Add a button](HTTP-API-Documentation#add-a-new-button)
+* [Add a switchable device to a button](HTTP-API-Documentation#add-a-device-to-a-button)
+* [Add an API command to a button](HTTP-API-Documentation#add-an-api-command-to-a-button)
+* [Add a switch button](HTTP-API-Documentation#add-a-new-switch-button)
+* [Add a switchable device to a switch button](HTTP-API-Documentation#add-a-device-to-a-switch-button)
+* [Add an API command to a switch button](HTTP-API-Documentation#add-an-api-command-to-a-switch-button)
+* [Remove a device](HTTP-API-Documentation#remove-a-device)
 
 ### Add a new room
 <code><b>server-ip</b>:<b>port</b>/api?interface=configuration&addroom=<b>objname</b>&setfriendlynames=<b>friendlynames</b>&hiddenroom=<b>hiddenroom</b>&password=<b>password</b></code>
@@ -432,5 +432,3 @@ Remember that you can put "%EmulatedSwitchStatus%" on the command, it will be re
 | ------------- | ------------- |-----|
 | objname       | Name of the object to remove |String |
 | Password      | Server's password |String |
-
-# WORK IN PROGRESS
