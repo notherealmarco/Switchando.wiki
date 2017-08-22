@@ -196,7 +196,8 @@ This API allows you to control every W light (or any PWM single-channel device) 
 | Password      | Server's password |String |
 
 ## Relay's API
-This API allows you to switch on and off a relay
+This API allows you to switch on and off a relay.
+For web relays see [this page](Web-relays-and-remote-buttons).
 
 ### JSON structure
 
