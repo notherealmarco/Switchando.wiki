@@ -44,9 +44,11 @@ Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, i
 
 * Scaricare i [precompilati]()
 * Installare le dipendenze obbligatorie: <code>apt-get install mono-complete</code>
-* Installare solo se si vuole installare il client web ufficiale o se si vuole configurare l'HTTPS: <code>apt-get install apache2</code>
+* Installare solo se si vuole installare il client web ufficiale in locale o se si vuole configurare l'HTTPS: <code>apt-get install apache2</code>
 * Installare la libreria [pigpio](http://abyz.co.uk/rpi/pigpio/download.html)
 * In caso vogliate il client web ufficiale, copiatelo nella directory di apache2 (di default: /var/www/html)
+
+Il client web ufficiale può anche essere utilizzato su un host esterno: <code>fantasy2001.com/HomeAutomationUI</code>
 
 # Funzioni da aggiungere
 * Antifurto con codice o impronta digitale da smartphone
