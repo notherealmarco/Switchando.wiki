@@ -44,7 +44,7 @@ Per una guida su come fare _visualizza questa pagina_.
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
 
 * Scaricare HomeAutomation Server e eventualmente Raspi-Client (download nel prossimo paragrafo);
-* Installare le dipendenze: "apt-get install mono-complete apache2";
+* Installare le dipendenze (<b>solo se si vuole installare il client web ufficiale o se si vuole configurare l'HTTPS</b>): "apt-get install mono-complete apache2";
 * Installare la libreria pigpio.
 * In caso vogliate il client web ufficiale, copiatelo nella directory di apache2 (di default: /var/www/html)
 
