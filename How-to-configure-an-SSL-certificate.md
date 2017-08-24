@@ -46,7 +46,7 @@ SSLCertificateFile /etc/letsencrypt/live/home.fantasy2001.com/fullchain.pem
 SSLCertificateKeyFile /etc/letsencrypt/live/home.fantasy2001.com/privkey.pem
 Include /etc/letsencrypt/options-ssl-apache.conf
 
-ServerName ServerName <b>YOUR SUBDOMAIN</b>
+ServerName <b>YOUR SUBDOMAIN</b>
 </VirtualHost>
 </pre>
 
