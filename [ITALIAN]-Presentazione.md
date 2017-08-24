@@ -46,17 +46,18 @@ Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, i
 * Scaricare HomeAutomation Server e eventualmente Raspi-Client (download nel prossimo paragrafo);
 * Installare le dipendenze: "apt-get install mono-complete apache2";
 * Installare la libreria pigpio.
-* Scaricare il client web ufficiale e copiarlo nella directory di apache2 (di default: /var/www/html)
+* In caso vogliate il client web ufficiale, copiatelo nella directory di apache2 (di default: /var/www/html)
 
 # Funzioni da aggiungere
 * Antifurto con codice o impronta digitale da smartphone
 * Supporto a Telegram per log e notifiche (dalla versione OB1RC2)
 * Timer e scheduler (per esempio accendere le luci del giardino automaticamente dalle 19:00 alle 06:30)
 * Sensori di temperatura e umidità sia GPIO che remoti tramite API con grafici nell'app
+* Documentazione per aggiungere moduli ad HomeAutomation
 * Documentazione su Raspi-Client in modo da poterlo ricreare per altre piattaforme
 
 # Errori
-* non conosciuto
+* Per favore, segnalate qualsiasi errore.
 
 # Guida all'avvio
 #### Configurazione del server
@@ -146,9 +147,11 @@ Una volta creato l'interruttore (o pulsante) è possibile aggiungere al pulsate 
 
 E' possibile configurare interruttori e pulsanti anche attraverso i comandi dell'API (questa funzione va utilizzata solo per i casi in cui non è possibile l'utilizzo del metodo di configurazione precedente).
 
+# Convertire HomeAutomation in HTTPS
+
+E' consigliabile usare HTTPS per avere una connessione sicura al 100% ed evitare possibili attacchi informatici che potrebbero impossessarsi della password.
+Noi consigliamo di usare i certificati gratuiti di [Let's Encrypt](https://letsencrypt.org/)
+Per una guida completa su come fare, leggi [how to configure an SSL certificate]() (pagina work in progress).
+
 # L'API di HomeAutomation
-La documentazione dell'API si può trovare QUI (disponibile in futuro).
-
-
-> > PAGINA IN CONTINUO AGGIORNAMENTO
-**
+Visita la pagina [HTTP API Documentation](HTTP-API-Documentation).
