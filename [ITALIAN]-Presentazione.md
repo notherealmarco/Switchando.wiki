@@ -67,7 +67,7 @@ Modificare il file "password.txt" scrivendo al suo interno la password scelta da
 #### Avvio del server
 
 <pre>sudo pigpiod #Inizializza la libreria pigpio
-mono "HomeAutomation 4.X Server.exe" #avvia il software</pre>
+mono "HomeAutomation 4 Server.exe" #avvia il software</pre>
 
 #### Configurazione ed avvio del Raspi-Client
 Modificare il file "raspi-client.config" scrivendo il nome del Raspi-Client, l'IP (locale) e la password del Server separati da chiocciola, ad esempio:
@@ -77,7 +77,7 @@ Modificare il file "raspi-client.config" scrivendo il nome del Raspi-Client, l'I
 Una volta configurato, il Raspi-Client è pronto per essere avviato:
 
 <pre>sudo pigpiod
-mono "HomeAutomation 4.X Raspi-Client.exe"</pre>
+mono "HomeAutomation 4 Raspi-Client.exe"</pre>
 
 Non è una cattiva idea impostare uno script di auto-avvio, utilizzando GNU Screen per mantenere attiva la sessione.
 
@@ -85,7 +85,7 @@ Installiamo GNU Screen tramite apt-get (da eseguire con i permessi di root)
 
 <code>apt-get install screen</code>
 
-Creiamo nella directory di HomeAutomation uno script (chiamato ad esempio "run"):
+Creiamo nella directory di HomeAutomation uno script (chiamato ad esempio "run") (già presente nei precompilati):
 
 <pre>#!/bin/bash
 sudo pigpiod
@@ -112,10 +112,15 @@ N.B. Tutti i comandi devono essere eseguiti da root (oppure tramite sudo).
 
 # Guida alla configurazione tramite UI
 
-#### Effettuare l'accesso alla UI
+#### Effettuare l'accesso alla sezione configurazioni del client web ufficiale
 
-*Tramite applicativo Android (sezione "Settings")
-*Tramite browser (http://ip del Server/config-index.html?ip=ip-del-Server)
+*Tramite browser (<code>ip-del-server/ui/config-index.html?protocol=<b>protocol</b>&ip=<b>ip</b>&password=<b>password</b></code>)
+
+|Variabile|      |
+|---------|------|
+protocol|Deve essere "HTTP" o "HTTPS"|
+ip|Ip e porta del server (esempio 192.168.1.114:8080)|
+password|Password del Server|
 
 (N.B. Tutti i Raspi-Client che verranno utilizzati devono essere connessi durante la configurazione)
 
@@ -146,6 +151,16 @@ Per aggiungere relé ed interruttori remoti utilizzando schede non Raspberry Pi 
 Una volta creato l'interruttore (o pulsante) è possibile aggiungere al pulsate degli apparati aggiunti in precedenza in modo che essi verranno comandati alla pressione del pulsante.
 
 E' possibile configurare interruttori e pulsanti anche attraverso i comandi dell'API (questa funzione va utilizzata solo per i casi in cui non è possibile l'utilizzo del metodo di configurazione precedente).
+
+# Accedere alla UI WEB ufficiale
+
+<code>ip-del-server/ui/index.html?protocol=<b>protocol</b>&ip=<b>ip</b>&password=<b>password</b></code>
+
+|Variabile|      |
+|---------|------|
+protocol|Deve essere "HTTP" o "HTTPS"|
+ip|Ip e porta del server (esempio 192.168.1.114:8080)|
+password|Password del Server|
 
 # Convertire HomeAutomation in HTTPS
 
