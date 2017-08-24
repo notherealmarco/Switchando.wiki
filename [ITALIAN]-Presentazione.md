@@ -7,7 +7,6 @@ HomeAutomation è un software progettato per funzionare su Raspberry Pi (al mome
 Il software open source permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non esclude il supporto per altri sistemi, quali ad esempio: Hue, Z-Wave, Sonoff, prese wireless varie. Aggiungere plug-in ad HomeAutomation è semplice, veloce ed alla portata di tutti i C# developers.
 
 
-
 # Come funziona
 Il software è stato concepito per rendere l'automazione di una casa più semplice che mai; per questo non sarà presente un'unica centralina alla quale collegare tutti gli apparati (luci, relé, persiane elettriche), ma è possibile collegare infiniti* Raspberry Pi e altre schede simili grazie all'API pubblica per semplificare la costruzione dell'impianto elettrico.
 
@@ -43,9 +42,9 @@ Per una guida su come fare _visualizza questa pagina_.
 # Come installare e configurare HomeAutomation
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
 
-* Scaricare HomeAutomation Server e eventualmente Raspi-Client (download nel prossimo paragrafo);
+* Scaricare i [precompilati]();
 * Installare le dipendenze (<b>solo se si vuole installare il client web ufficiale o se si vuole configurare l'HTTPS</b>): "apt-get install mono-complete apache2";
-* Installare la libreria pigpio.
+* Installare la libreria [pigpio](http://abyz.co.uk/rpi/pigpio/download.html).
 * In caso vogliate il client web ufficiale, copiatelo nella directory di apache2 (di default: /var/www/html)
 
 # Funzioni da aggiungere
