@@ -26,6 +26,17 @@ Server e Raspi-Client sono in grado di comunicare tra di loro tramite un protoco
 
 Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server richiede un IP che non cambia, e le porte 80 (interfaccia web per browser) e 8080 (api HTTP) aperte verso l'esterno per poter controllare la casa da remoto.
 
+# Funzioni da aggiungere
+* Antifurto con codice o impronta digitale da smartphone
+* Supporto a Telegram per log e notifiche (dalla versione OB1RC2)
+* Timer e scheduler (per esempio accendere le luci del giardino automaticamente dalle 19:00 alle 06:30)
+* Sensori di temperatura e umidità sia GPIO che remoti tramite API con grafici nell'app
+* Documentazione per aggiungere moduli ad HomeAutomation
+* Documentazione su Raspi-Client in modo da poterlo ricreare per altre piattaforme
+
+# Errori
+* Per favore, segnalate qualsiasi errore.
+
 # Domande frequenti
 
 > Sono costretto ad utilizzare il client Android/Web ufficiale?
@@ -49,17 +60,6 @@ Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, i
 * In caso vogliate il client web ufficiale, copiatelo nella directory di apache2 (di default: /var/www/html)
 
 Il client web ufficiale può anche essere utilizzato su un host esterno: <code>fantasy2001.com/HomeAutomationUI</code>
-
-# Funzioni da aggiungere
-* Antifurto con codice o impronta digitale da smartphone
-* Supporto a Telegram per log e notifiche (dalla versione OB1RC2)
-* Timer e scheduler (per esempio accendere le luci del giardino automaticamente dalle 19:00 alle 06:30)
-* Sensori di temperatura e umidità sia GPIO che remoti tramite API con grafici nell'app
-* Documentazione per aggiungere moduli ad HomeAutomation
-* Documentazione su Raspi-Client in modo da poterlo ricreare per altre piattaforme
-
-# Errori
-* Per favore, segnalate qualsiasi errore.
 
 # Guida all'avvio
 #### Configurazione del server
