@@ -7,7 +7,7 @@ With this API you can create your own client with your own UI to control HomeAut
 
 This API is based on HTTP/GET requests, every request is following this format: <code><b>https</b>://<b>server-ip</b>:<b>port</b>/api?interface=<b>{sub API and methods}</b></code>
 
-The protocol by default is HTTP, read the _how to create an SSL certificate_ page.
+The protocol by default is HTTP, read the [how to configure an SSL certificate](How-to-configure-an-SSL-certificate) page.
 
 *This API is organized in different sub APIs (or modules), every module has got his own methods (you can learn more about the structure by visiting the _work in progress_ page).
 
@@ -19,7 +19,7 @@ These are all the modules's API
 * [RGB Lights API](HTTP-API-Documentation#rgb-lights-api)
 * [W (PWM single channel) Lights API](HTTP-API-Documentation#w-lights-api)
 * [Relays API](HTTP-API-Documentation#relays-api)
-* [Buttons API (for remote buttons only, please look at the [remote relay](Web-relays-and-remote-buttons) page)](HTTP-API-Documentation#buttonss-api)
+* [Buttons API](HTTP-API-Documentation#buttonss-api) (for remote buttons only, please look at the [remote relay](Web-relays-and-remote-buttons) page)
 * [Configuration API](HTTP-API-Documentation#configuration-api)
 
 ## GET data API
