@@ -1,7 +1,7 @@
 # Why do I need HTTPS?
 Because somebody can intercept your requests and steal your password, better to stay safe 👍.
 
-# So, how can I create a free SSL certificate?
+### So, how can I create a free SSL certificate?
 You can use Let's Encrypt to generate your free SSL certificate
 
 # Installing Cerbot
