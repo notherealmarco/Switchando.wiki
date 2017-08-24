@@ -165,7 +165,7 @@ E' possibile configurare interruttori e pulsanti anche attraverso i comandi dell
 |Variabile|      |
 |---------|------|
 protocol|Deve essere "HTTP" o "HTTPS"|
-ip|Ip e porta del server (esempio 192.168.1.114:8080)|
+ip|Ip e porta del server, appena installato è HTTP 8080 (esempio 192.168.1.114:8080)|
 password|Password del Server|
 
 # Convertire HomeAutomation in HTTPS
