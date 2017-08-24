@@ -39,6 +39,10 @@ Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server
 
 # Domande frequenti
 
+> Perché il link al gruppo Telegram di supporto non è disponibile?
+
+Perché altrimenti <i>Marco Romboli</i> mi banna.
+
 > Sono costretto ad utilizzare il client Android/Web ufficiale?
 
 Assolutamente no, l'API REST permette lo sviluppo di un client a proprio piacimento.
