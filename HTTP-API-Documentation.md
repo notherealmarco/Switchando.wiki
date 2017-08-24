@@ -43,7 +43,7 @@ Room json data:
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
 | Name          | Name of the room    |String |
-| FriendlyNames | Aliases of the name |Sting[] |
+| FriendlyNames | Aliases of the name |String[] |
 | Objects       | Devices in the room (see the next paragraph) |IObject[] |
 | Hidden        | Tells to the client if a room should be shown |Boolean |
 
@@ -55,7 +55,7 @@ IObject json data:
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
 | Name          | Name of the device  |String |
-| FriendlyNames | Aliases of the name |Sting[] |
+| FriendlyNames | Aliases of the name |String[] |
 | Description   | What the devices is/do in real life |String |
 | ObjectType    | What device is (e.g. an RGB light or a relay) |Integer |
 
@@ -69,7 +69,7 @@ ISwitchableObject json data:
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
 | Name          | Name of the device  |String |
-| FriendlyNames | Aliases of the name |Sting[] |
+| FriendlyNames | Aliases of the name |String[] |
 | Description   | What the devices is/do in real life |String |
 | Switch        | Is the device on or off? |Boolean |
 | ObjectType    | What device is (e.g. an RGB light or a relay) |Integer |
@@ -95,7 +95,7 @@ This API allows you to control every RGB light in HomeAutomation.
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
 | Name          | Name of the device  |String |
-| FriendlyNames | Aliases of the name |Sting[] |
+| FriendlyNames | Aliases of the name |String[] |
 | Description   | What the devices is/do in real life |String |
 | Switch        | Is the device on or off? |Boolean |
 | ObjectType    | What device is (e.g. a light or a relay) (lights are 0) |Integer |
@@ -161,7 +161,7 @@ This API allows you to control every W light (or any PWM single-channel device) 
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
 | Name          | Name of the device  |String |
-| FriendlyNames | Aliases of the name |Sting[] |
+| FriendlyNames | Aliases of the name |String[] |
 | Description   | What the devices is/do in real life |String |
 | Switch        | Is the device on or off? |Boolean |
 | ObjectType    | What device is (e.g. a light or a relay) (lights are 0) |Integer |
@@ -204,7 +204,7 @@ For web relays see [this page](Web-relays-and-remote-buttons).
 | Parameter     | Description   |Type |
 | ------------- | ------------- |-----|
 | Name          | Name of the device  |String |
-| FriendlyNames | Aliases of the name |Sting[] |
+| FriendlyNames | Aliases of the name |String[] |
 | Description   | What the devices is/do in real life |String |
 | Eanbled       | Is the relay on or off? |Boolean |
 | ObjectType    | What device is (e.g. a light or a relay) (relays are 2) |Integer |
