@@ -172,7 +172,7 @@ password|Password del Server|
 
 E' consigliabile usare HTTPS per avere una connessione sicura al 100% ed evitare possibili attacchi informatici che potrebbero impossessarsi della password.
 Noi consigliamo di usare i certificati gratuiti di [Let's Encrypt](https://letsencrypt.org/)
-Per una guida completa su come fare, leggi [how to configure an SSL certificate]() (pagina work in progress).
+Per una guida completa su come fare, leggi [how to configure an SSL certificate](How-to-configure-an-SSL-certificate) (pagina work in progress).
 
 # L'API di HomeAutomation
 Visita la pagina [HTTP API Documentation](HTTP-API-Documentation).
