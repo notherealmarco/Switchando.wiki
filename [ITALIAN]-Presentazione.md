@@ -43,7 +43,8 @@ Per una guida su come fare _visualizza questa pagina_.
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
 
 * Scaricare i [precompilati]();
-* Installare le dipendenze (<b>solo se si vuole installare il client web ufficiale o se si vuole configurare l'HTTPS</b>): "apt-get install mono-complete apache2";
+* Installare le dipendenze obbligatorie: <code>apt-get install mono-complete</code>
+* Installare solo se si vuole installare il client web ufficiale o se si vuole configurare l'HTTPS: <code>apt-get install apache2</code>;
 * Installare la libreria [pigpio](http://abyz.co.uk/rpi/pigpio/download.html).
 * In caso vogliate il client web ufficiale, copiatelo nella directory di apache2 (di default: /var/www/html)
 
