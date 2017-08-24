@@ -125,7 +125,7 @@ N.B. Tutti i comandi devono essere eseguiti da root (oppure tramite sudo).
 |Variabile|      |
 |---------|------|
 protocol|Deve essere "HTTP" o "HTTPS"|
-ip|Ip e porta del server (esempio 192.168.1.114:8080)|
+ip|Ip e porta del server, appena installato è HTTP 8080 (esempio 192.168.1.114:8080)|
 password|Password del Server|
 
 (N.B. Tutti i Raspi-Client che verranno utilizzati devono essere connessi durante la configurazione)
