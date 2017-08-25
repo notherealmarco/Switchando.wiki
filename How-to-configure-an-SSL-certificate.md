@@ -18,7 +18,7 @@ So, how to configure apache2 to reverse-proxy the HomeAutomation's default HTTP 
 Here we go:
 <pre>
 
-\<VirtualHost *:443>
+&lt;VirtualHost *:443&gt;
 ProxyPass / http://0.0.0.0:8080/
 ProxyPassReverse / http://0.0.0.0:8080/
 
@@ -30,12 +30,12 @@ SSLCertificateKeyFile /etc/letsencrypt/live/<b>your domain</b>/privkey.pem
 Include /etc/letsencrypt/options-ssl-apache.conf
 
 ServerName <b>YOUR SUBDOMAIN</b>
-</VirtualHost>
+&lt;/VirtualHost&gt;
 </pre>
 
 If you have the official client self-hosted, it's a good thing to put SSL also on it, here we go:
 <pre>
-<VirtualHost *:443>
+&lt;VirtualHost *:443&gt;
 
 ServerAdmin info@fantasy2001.com
 DocumentRoot /var/www/html
@@ -48,7 +48,7 @@ SSLCertificateKeyFile /etc/letsencrypt/live/<b>your domain</b>/privkey.pem
 Include /etc/letsencrypt/options-ssl-apache.conf
 
 ServerName <b>YOUR SUBDOMAIN</b>
-</VirtualHost>
+&lt;/VirtualHost&gt;
 </pre>
 
 You can change "/var/www/html" with the path where the web client is.
