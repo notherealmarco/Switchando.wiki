@@ -17,15 +17,16 @@ So, how to configure apache2 to reverse-proxy the HomeAutomation's default HTTP 
 
 Here we go:
 <pre>
-<VirtualHost *:443>
+
+<<VirtualHost *:443>>
 ProxyPass / http://0.0.0.0:8080/
 ProxyPassReverse / http://0.0.0.0:8080/
 
 ErrorLog ${APACHE_LOG_DIR}/error.log
 CustomLog ${APACHE_LOG_DIR}/access.log combined
 
-SSLCertificateFile /etc/letsencrypt/live/home.fantasy2001.com/fullchain.pem
-SSLCertificateKeyFile /etc/letsencrypt/live/home.fantasy2001.com/privkey.pem
+SSLCertificateFile /etc/letsencrypt/live/<b>your domain</b>/fullchain.pem
+SSLCertificateKeyFile /etc/letsencrypt/live/<b>your domain</b>/privkey.pem
 Include /etc/letsencrypt/options-ssl-apache.conf
 
 ServerName <b>YOUR SUBDOMAIN</b>
