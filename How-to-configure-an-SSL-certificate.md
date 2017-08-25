@@ -18,7 +18,7 @@ So, how to configure apache2 to reverse-proxy the HomeAutomation's default HTTP 
 Here we go:
 <pre>
 
-<><VirtualHost *:443><>
+<<>VirtualHost *:443>
 ProxyPass / http://0.0.0.0:8080/
 ProxyPassReverse / http://0.0.0.0:8080/
 
