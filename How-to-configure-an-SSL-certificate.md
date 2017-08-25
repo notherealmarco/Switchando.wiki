@@ -19,6 +19,7 @@ Here we go:
 <pre>
 
 &lt;VirtualHost *:443&gt;
+
 ProxyPass / http://0.0.0.0:8080/
 ProxyPassReverse / http://0.0.0.0:8080/
 
