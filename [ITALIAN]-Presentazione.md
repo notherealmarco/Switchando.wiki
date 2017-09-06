@@ -35,7 +35,7 @@ Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server
 * Documentazione su Raspi-Client in modo da poterlo ricreare per altre piattaforme
 
 # Errori
-* [•] `#f03c15` Con GNU NANO la password non viene letta correttamente dal server. Soluzione temporanea: usare altri editor.
+* ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Con GNU NANO la password non viene letta correttamente dal server. Soluzione temporanea: usare altri editor.
 * Per favore, segnalate qualsiasi errore.
 
 # Domande frequenti
