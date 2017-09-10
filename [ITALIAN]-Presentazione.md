@@ -107,7 +107,7 @@ done</pre>
 Ci spostiamo poi su "/etc/init.d", dove andremo a creare un altro script (chiamato ad esempio "boothomeautomation"):
 
 <pre>#!/bin/bash
-screen -d -m -S "HomeAutomation" "./home/pi/HomeAutomation/run"</pre>
+screen -d -m /home/pi/HomeAutomation/run</pre>
 
 Rendiamo lo script eseguibile:
 
