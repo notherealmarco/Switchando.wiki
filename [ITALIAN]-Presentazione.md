@@ -69,6 +69,8 @@ Il client web ufficiale può anche essere utilizzato su un host esterno: <code>f
 # Guida all'avvio
 #### Configurazione del server
 
+N.B. Il Raspi-Client non va installato sul Server, ma solo su altri eventuali Raspberry Pi.
+
 Modificare il file "password.txt" scrivendo al suo interno la password scelta da inserire in tutti gli altri dispositivi per stabilire la connessione.
 
 #### Avvio del server
