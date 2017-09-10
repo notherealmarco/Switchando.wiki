@@ -139,7 +139,7 @@ password|Password del Server|
 * Friendly names (nomi che potranno essere utilizzati nei comandi vocali*);
 * Hidden room (va a nascondere la stanza dall'interfaccia grafica, ottimo per creare dei raggruppamenti per i comandi vocali*, esempio: "spegni tutte le luci").
 
-N.B. I comandi vocali sono implementati in inglese e senza AI, pertanto l'API dei comandi vocali verrà riscritta in future versioni, utilizzando anche api.ai.
+N.B. I comandi vocali non sono ancora implementati al 100%.
 
 #### Aggiungere un apparato
 
