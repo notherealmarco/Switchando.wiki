@@ -1,1 +1,1 @@
-Latest version: OB1RC1
+Latest version: OB1RC2 (nightly)
