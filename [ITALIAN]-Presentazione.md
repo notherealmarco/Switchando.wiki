@@ -58,7 +58,7 @@ Per una guida su come fare _visualizza questa pagina_.
 # Come installare e configurare HomeAutomation
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
 
-* Scaricare i [precompilati](http://fantasy2001.com/OB1RC1.zip)
+* Scaricare i [precompilati](http://fantasy2001.com/HomeAutomation.zip)
 * Installare le dipendenze obbligatorie: <code>apt-get install mono-complete</code>
 * Installare solo se si vuole installare il client web ufficiale in locale o se si vuole configurare l'HTTPS: <code>apt-get install apache2</code>
 * Installare la libreria [pigpio](http://abyz.co.uk/rpi/pigpio/download.html)
