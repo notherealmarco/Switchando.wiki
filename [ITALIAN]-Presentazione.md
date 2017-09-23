@@ -27,18 +27,18 @@ Server e Raspi-Client sono in grado di comunicare tra di loro tramite un protoco
 
 Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server richiede un IP che non cambia, e le porte 80 (interfaccia web per browser) e 8080 (api HTTP) aperte verso l'esterno per poter controllare la casa da remoto.
 
-# Funzioni da aggiungere in OB1BV4 (Bountiful Update)
+## Funzioni da aggiungere in OB1BV4 (Bountiful Update)
 * Migliorie agli scenari
 * Supporto agli scenari da interfaccia web
 * Eseguire uno scenario alla pressione di un pulsante
 * Supporto a Telegram per log e notifiche
 * Timer e scheduler (per esempio accendere le luci del giardino automaticamente dalle 19:00 alle 06:30)
 
-# Funzioni da aggiungere in OB1BV5 (Feeling Update)
+## Funzioni da aggiungere in OB1BV5 (Feeling Update)
 * Sensori di temperatura e umidità sia GPIO che remoti tramite API con grafici nell'app
 * Widget meteo nuovamente attivo e funzionante
 
-# Funzioni da aggiungere in OB1BV5 (Noisy Update)
+## Funzioni da aggiungere in OB1BV5 (Noisy Update)
 * Antifurto con codice o impronta digitale da smartphone
 * Supporto completo alle notifiche push
 
