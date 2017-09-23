@@ -1,11 +1,10 @@
 # Benvenuti su HomeAutomation v4!
 
-HomeAutomation è un software di automazione sviluppato interamente da Marco Realacci, inizialmente voleva pilotare una ledstrip RGB dell'IKEA.
+HomeAutomation è un software di automazione sviluppato interamente da Marco Realacci.
 
-HomeAutomation è un software progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
+Esso progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
 
-Il software open source permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non esclude il supporto per altri sistemi, quali ad esempio: Hue, Z-Wave, Sonoff, prese wireless varie. Aggiungere plug-in ad HomeAutomation è semplice, veloce ed alla portata di tutti i C# developers.
-
+Il software open source permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non esclude il supporto per altri sistemi, quali ad esempio: Hue, Z-Wave, Sonoff, prese wireless varie che potranno essere rese funzionanti grazie ai plug-in, questi ultimi sono molto semplici da implementare ed alla portata di ogni sviluppatore, che sia esperto o alle prime armi.
 
 # Come funziona
 Il software è stato concepito per rendere l'automazione di una casa più semplice che mai; per questo non sarà presente un'unica centralina alla quale collegare tutti gli apparati (luci, relé, persiane elettriche), ma è possibile collegare infiniti* Raspberry Pi e altre schede simili grazie all'API pubblica per semplificare la costruzione dell'impianto elettrico.
@@ -13,29 +12,40 @@ Il software è stato concepito per rendere l'automazione di una casa più sempli
 > *Né la RAM né il DHCP sono infiniti.
 
 <br />
-Il software prevede un'unità principale, il "Server", che gestisce tutte le connessioni con le altre unità Raspberry Pi nell'abitazione, i "Raspi-Client"; quest'ultimo verrà collegato a tutti gli apparati.
+Il software prevede un'unità principale, il "Server", che gestisce tutte le connessioni con le altre unità Raspberry Pi nell'abitazione, i "Raspi-Client", quest'ultimo verrà collegato a tutti gli apparati.
+
+Raspi-Client funziona solo su Raspberry Pi, ma grazie all'aggiunta di un plugin al Server si può estendere il supporto per HomeAutomation a potenzialmente tutti i dispositivi IoT Open Source, come già è stato effettuato per i relé sugli ESP8266.
 <br />
 
 > N.B. Il Server contiene anche il Raspi-Client, perciò non c'è bisogno di dedicare un Raspberry Pi solo ed esclusivamente per gestire la rete, il Server può anche essere collegato a un qualsiasi apparato.
 
 #
-Sia Server che Raspi-Client possono essere connessi via Wi-Fi, ma in caso di segnale debole possono verificarsi rallentamenti causati da disconnessioni improvvise dei Raspberry dalla rete, pertanto è consigliabile che il Server venga connesso via cavo.
+Sia Server che Raspi-Client possono essere connessi via Wi-Fi, ma in caso di segnale debole possono verificarsi rallentamenti causati da disconnessioni improvvise dei Raspberry dalla rete non causate da Switchando, pertanto è consigliabile che il Server venga connesso via cavo.
 
 ### Come comunicano tra di loro
-Server e Raspi-Client sono in grado di comunicare tra di loro tramite un protocollo basato su messaggi UTF-8 inviati tramite una connessione TCP/IP sulla porta interna 2345.
+Server e Raspi-Client sono in grado di comunicare tra di loro tramite un protocollo basato su messaggi in codifica UTF-8 inviati tramite una connessione TCP/IP sulla porta interna 2345 (verrà convertito in MQTT in una prossima versione).
 
 Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server richiede un IP che non cambia, e le porte 80 (interfaccia web per browser) e 8080 (api HTTP) aperte verso l'esterno per poter controllare la casa da remoto.
 
-# Funzioni da aggiungere
-* Antifurto con codice o impronta digitale da smartphone
-* Supporto a Telegram per log e notifiche (dalla versione OB1RC2)
+# Funzioni da aggiungere in OB1BV4 (Bountiful Update)
+* Migliorie agli scenari
+* Supporto agli scenari da interfaccia web
+* Eseguire uno scenario alla pressione di un pulsante
+* Supporto a Telegram per log e notifiche
 * Timer e scheduler (per esempio accendere le luci del giardino automaticamente dalle 19:00 alle 06:30)
-* Sensori di temperatura e umidità sia GPIO che remoti tramite API con grafici nell'app
-* Documentazione per aggiungere moduli ad HomeAutomation
-* Documentazione su Raspi-Client in modo da poterlo ricreare per altre piattaforme
 
-# Errori
-* Per favore, segnalate qualsiasi errore.
+# Funzioni da aggiungere in OB1BV5 (Feeling Update)
+* Sensori di temperatura e umidità sia GPIO che remoti tramite API con grafici nell'app
+* Widget meteo nuovamente attivo e funzionante
+
+# Funzioni da aggiungere in OB1BV5 (Noisy Update)
+* Antifurto con codice o impronta digitale da smartphone
+* Supporto completo alle notifiche push
+
+# Errori (versione OB1BV3 Developers Update)
+* Avvio troppo lento (circa 10-15 secondi di avvio) causato dall'aggiunta di molti nuovi componenti
+* Connessione tra Server e Raspi-Client meno stabile della precedente versione, si potrebbero verificare alcuni rallentamenti di pochi secondi utilizzando l'app web, ma ciò non accade frequentemente
+* Raspi-Client è più lento all'avvio se viene riavviato il Server (non causa problemi nell'uso quotidiano)
 
 # Domande frequenti
 
@@ -178,3 +188,6 @@ Per una guida completa su come fare, leggi [how to configure an SSL certificate]
 
 # L'API di HomeAutomation
 Visita la pagina [HTTP API Documentation](HTTP-API-Documentation).
+
+# Aggiungere plug-in per aumentare le funzioni di Server e Raspi-Client
+Pagina work-in-progress.
