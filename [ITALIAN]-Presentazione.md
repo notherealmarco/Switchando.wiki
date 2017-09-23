@@ -1,4 +1,4 @@
-# Benvenuti su HomeAutomation v4!
+# Benvenuti su HomeAutomation v4.5!
 
 HomeAutomation è un software di automazione sviluppato interamente da Marco Realacci.
 
