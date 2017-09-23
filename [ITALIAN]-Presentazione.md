@@ -1,6 +1,6 @@
-# Benvenuti su HomeAutomation v4.5!
+# Benvenuti su Switchando Automation v4.5!
 
-HomeAutomation è un software di automazione sviluppato interamente da Marco Realacci.
+Switchando Automation è un software di automazione sviluppato interamente da Marco Realacci.
 
 Esso progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
 
@@ -14,7 +14,7 @@ Il software è stato concepito per rendere l'automazione di una casa più sempli
 <br />
 Il software prevede un'unità principale, il "Server", che gestisce tutte le connessioni con le altre unità Raspberry Pi nell'abitazione, i "Raspi-Client", quest'ultimo verrà collegato a tutti gli apparati.
 
-Raspi-Client funziona solo su Raspberry Pi, ma grazie all'aggiunta di un plugin al Server si può estendere il supporto per HomeAutomation a potenzialmente tutti i dispositivi IoT Open Source, come già è stato effettuato per i relé sugli ESP8266.
+Raspi-Client funziona solo su Raspberry Pi, ma grazie all'aggiunta di un plugin al Server si può estendere il supporto per Switchando a potenzialmente tutti i dispositivi IoT Open Source, come già è stato effettuato per i relé sugli ESP8266.
 <br />
 
 > N.B. Il Server contiene anche il Raspi-Client, perciò non c'è bisogno di dedicare un Raspberry Pi solo ed esclusivamente per gestire la rete, il Server può anche essere collegato a un qualsiasi apparato.
@@ -64,7 +64,7 @@ L'API TCP invece è accessibile solo a livello di rete locale e permette una com
 Puoi usare un qualsiasi server (come Apache o NGINX) per il reverse-proxy sulla porta locale HTTP 8080.
 Per una guida su come fare _visualizza questa pagina_.
 
-# Come installare e configurare HomeAutomation
+# Come installare e configurare Switchando Automation
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
 
 * Scaricare i [precompilati](http://fantasy2001.com/HomeAutomation.zip)
@@ -180,13 +180,13 @@ protocol|Deve essere "HTTP" o "HTTPS"|
 ip|Ip e porta del server, appena installato è HTTP 8080 (esempio 192.168.1.114:8080)|
 password|Password del Server|
 
-# Convertire HomeAutomation in HTTPS
+# Convertire Switchando Automation in HTTPS
 
 E' consigliabile usare HTTPS per avere una connessione sicura al 100% ed evitare possibili attacchi informatici che potrebbero impossessarsi della password.
 Noi consigliamo di usare i certificati gratuiti di [Let's Encrypt](https://letsencrypt.org/)
 Per una guida completa su come fare, leggi [how to configure an SSL certificate](How-to-configure-an-SSL-certificate).
 
-# L'API di HomeAutomation
+# L'API di Switchando Automation
 Visita la pagina [HTTP API Documentation](HTTP-API-Documentation).
 
 # Aggiungere plug-in per aumentare le funzioni di Server e Raspi-Client
