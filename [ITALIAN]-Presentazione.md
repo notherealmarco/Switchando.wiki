@@ -2,11 +2,9 @@
 
 Switchando Automation è un software di automazione sviluppato interamente da Marco Realacci.
 
-
 <img align="right" src="http://fantasy2001.com/Switchando.svg">
 
-
-Esso progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
+Esso è progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
 
 Il software open source permette l'automazione di un'intera abitazione utilizzando la GPIO dei Raspberry Pi, questo non esclude il supporto per altri sistemi, quali ad esempio: Hue, Z-Wave, Sonoff, prese wireless varie che potranno essere rese funzionanti grazie ai plug-in, questi ultimi sono molto semplici da implementare ed alla portata di ogni sviluppatore, che sia esperto o alle prime armi.
 
