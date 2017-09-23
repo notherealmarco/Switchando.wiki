@@ -2,7 +2,6 @@
 
 Switchando Automation è un software di automazione sviluppato interamente da Marco Realacci.
 
-![Loading logo](http://fantasy2001.com/Switchando.svg)
 <img style="float: right;" src="http://fantasy2001.com/Switchando.svg">
 
 
