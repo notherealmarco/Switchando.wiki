@@ -2,8 +2,8 @@
 
 Switchando Automation è un software di automazione sviluppato interamente da Marco Realacci.
 
-<img src="http://fantasy2001.com/Switchando.svg">
-<img align="right" src="http://fantasy2001.com/Switchando.svg">
+
+<img align="center" src="http://fantasy2001.com/Switchando.svg">
 
 
 Esso progettato per funzionare su Raspberry Pi (al momento tutti i Pi sono supportati).
