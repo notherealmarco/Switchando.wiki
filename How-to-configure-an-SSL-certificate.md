@@ -8,7 +8,7 @@ You can use Let's Encrypt to generate your free SSL certificate
 
 * If you don't have apache web server, install it: <code>sudo apt-get install apache2</code>
 * Clone the Cerbot GitHub repo: <code>git clone https://github.com/certbot/certbot.git</code>
-* You'll need a domain, if you don't have one, use one of multiple free domain registration services, or just use a dynamic DNS (you'll need this if you have a dynamic IP).
+* You'll need a domain, if you don't have one, use one of multiple free domain registration services, or just use a dynamic DNS (you'll need this if you have a dynamic IP address).
 * Run the letsencrypt-auto script with <code>./letsencrypt-auto</code> and follow the setup, you'll have to put your e-mail and your subdomain (example house.fantasy2001.com).
 
 And you'll have your brand new SSL certificate working and SSL enabled on your server.
