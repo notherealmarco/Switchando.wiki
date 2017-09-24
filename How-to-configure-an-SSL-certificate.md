@@ -61,4 +61,4 @@ After this we're redy to use Switchando over SSL, so let's edit the web client's
 
 P.S. You can change "/var/www/html" with the path where the web client is.
 
-Enjoy your new SSL certificate!
+<i>Enjoy your new SSL certificate!</i>
