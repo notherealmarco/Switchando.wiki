@@ -52,9 +52,9 @@ Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server
 
 # Domande frequenti
 
-> Perché il link al gruppo Telegram di supporto non è disponibile?
+> Qual'è il link del gruppo Telegram di supporto italiano?
 
-Perché altrimenti <i>Marco</i> di overVolt mi banna.
+[https://t.me/joinchat/A2WWRkLBp8LdDPU8xL3tnQ](https://t.me/joinchat/A2WWRkLBp8LdDPU8xL3tnQ)
 
 > Sono costretto ad utilizzare il client Android/Web ufficiale?
 
