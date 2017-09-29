@@ -48,7 +48,6 @@ Non c'è bisogno di impostare un IP fisso a tutti i Raspi-Client, solo il Server
 * Avvio troppo lento (circa 10-15 secondi di avvio) causato dall'aggiunta di molti nuovi componenti
 * Connessione tra Server e Raspi-Client meno stabile della precedente versione, si potrebbero verificare alcuni rallentamenti di pochi secondi utilizzando l'app web, ma ciò non accade frequentemente
 * Raspi-Client è più lento all'avvio se viene riavviato il Server (non causa problemi nell'uso quotidiano)
-* Spegnendo una stanza intera alcuni dispostivi rimangono accesi (già risolto, verrà pubblicato il fix all'arrivo di BV4)
 
 # Domande frequenti
 
