@@ -70,7 +70,7 @@ Per una guida su come fare _visualizza questa pagina_.
 Il sistema operativo deve essere Raspbian Lite (consigliato) o Raspbian Pixel, installabili anche tramite NOOBS (New Out Of Box Software).
 
 * Scaricare i [precompilati](http://fantasy2001.com/SwitchandoAutomation.zip)
-CONSIGLIO INVECE DI SCARICARE LA VERSIONE PRECEDENTE ALLA OB1BV3 IN QUANTO E' ASSENTE DA BUG, SI PUO' REPERIRE QUI: [http://fantasy2001.com/HomeAutomation_OB1RC2.zip](http://fantasy2001.com/HomeAutomation_OB1RC2.zip)
+<br />CONSIGLIO INVECE DI SCARICARE LA VERSIONE PRECEDENTE ALLA OB1BV3 IN QUANTO E' ASSENTE DA BUG, SI PUO' REPERIRE QUI: [http://fantasy2001.com/HomeAutomation_OB1RC2.zip](http://fantasy2001.com/HomeAutomation_OB1RC2.zip)
 * Installare le dipendenze obbligatorie: <code>apt-get install mono-complete</code>
 * Installare solo se si vuole installare il client web ufficiale in locale o se si vuole configurare l'HTTPS: <code>apt-get install apache2</code>
 * Installare la libreria [pigpio](http://abyz.co.uk/rpi/pigpio/download.html)
