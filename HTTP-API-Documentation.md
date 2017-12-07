@@ -1,4 +1,6 @@
-# HomeAutomation 4.5 HTTP API
+# HomeAutomation v4 HTTP API
+
+## THIS IS THE OLD (OB1RC2 AND LOWER) API AND IS NOT WORKING ANYMORE, WE'RE WRITING THE DOC FOR THE NEW API.
 
 HomeAutomation's API provides you full control to HomeAutomation Server.
 With this API you can create your own client with your own UI to control HomeAutomation.
