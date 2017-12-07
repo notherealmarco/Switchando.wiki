@@ -5,8 +5,8 @@
 * Install [pigpio](http://abyz.co.uk/rpi/pigpio/download.html) library
 
 #### Boot up Switchando Server
-<pre>sudo pigpiod #Initialize pigpio_if2 library
-mono "HomeAutomation 4 Server.exe"</pre>
+<code>sudo pigpiod #Initialize pigpio_if2 library
+mono "HomeAutomation 4 Server.exe"</code>
 
 You'll be asked for MQTT login (address can be localhost or the RPi's local IP, if your broker does not require login*, just hit enter) and the admin password.<br />
 *If you're following this guide your broker is Eclipse Mosquitto™ which by default does not require login.
