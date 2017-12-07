@@ -8,7 +8,7 @@ Just implement the following HTTP API on your non-Raspberry or use a pre made co
 
 |               | download and tutorial | Developer |
 | ------------- | ------------- |-----|
-|Coming soon|||
+|No one for now :/|||
 
 # API Events:
 ### Successfully connected to WiFi
