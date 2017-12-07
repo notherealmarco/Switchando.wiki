@@ -14,7 +14,9 @@ Just implement the following HTTP API on your non-Raspberry or use a pre made co
 # API Events:
 ### Successfully connected to WiFi
 Make a web request to the server's HTTP API:
-<code>server-ip:port/interface=web_relay&online=<b>web relay's ID</b>@<b>local IP address</b>&password=<b>password</b></code>
+Every request needs login!
+
+<code>server-ip:port/api/web_relay/handshake=objname=<b>web relay's ID</b>&address=<b>local IP address</b>
 
 ### Switch on
 Switch on the web relay event:
@@ -28,3 +30,4 @@ Remember that switch on and off commands will be sent from HomeAutomation Server
 
 # Remote buttons
 To implement remote buttons, look at the [HTTP API Documentation](HTTP-API-Documentation).
+#### That API is not working anymore! The new API is not documentated yet...
