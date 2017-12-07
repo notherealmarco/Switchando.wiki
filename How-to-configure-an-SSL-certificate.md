@@ -13,7 +13,7 @@ You can use Let's Encrypt to generate your free SSL certificate
 
 And you'll have your brand new SSL certificate working and SSL enabled on your server.
 
-So, how to configure apache2 to reverse-proxy the HomeAutomation's default HTTP server on 8080 port?
+#### So, how to configure apache2 to reverse-proxy the HomeAutomation's default HTTP server on 8080 port?
 
 Here we go:
 <pre>
