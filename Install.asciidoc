@@ -2,7 +2,7 @@
 
 * Download latest http://direct.fantasy2001.com/switchando-server-SW-BU4.5b04S.zip[build]
 * Install dependencies: <code>apt-get install mono-complete screen mosquitto mosquitto-clients</code>
-* Install pigpio library[http://abyz.co.uk/rpi/pigpio/download.html]
+* Install (pigpio library)[http://abyz.co.uk/rpi/pigpio/download.html]
 
 #### Boot up Switchando Server
 <pre>sudo pigpiod #Initialize pigpio_if2 library
