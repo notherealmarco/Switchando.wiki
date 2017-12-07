@@ -11,7 +11,7 @@ mono "HomeAutomation 4 Server.exe"</pre>
 You'll be asked for MQTT login (address can be localhost or the RPi's local IP, if your broker does not require login*, just hit enter) and the admin password.<br />
 *If you're following this guide your broker is Eclipse Mosquitto™ which by default does not require login.
 
-* Switchando can run also on non-Raspberry Pi devices (without pigpio installed), just need to add the "--nogpio" parameter, and it will not load pigpio.
+<pre>Switchando can run also on non-Raspberry Pi devices (without pigpio installed), just need to add the "--nogpio" parameter, and it will not load pigpio.</pre>
 
 ## Configure Switchando Server
 
