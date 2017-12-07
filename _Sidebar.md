@@ -1,1 +1,1 @@
-Latest version: SW-BU4.5b04(BETA)
+Latest version: SW-BU4.5b04 (BETA)
