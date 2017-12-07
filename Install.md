@@ -1,6 +1,6 @@
 # How to install Switchando Automation Server (on any Linux distro)
 
-* Download latest [build](http://direct.fantasy2001.com/switchando-server-SW-BU4.5b04S.zip)
+* Download the [latest build](http://direct.fantasy2001.com/switchando-server-SW-BU4.5b04S.zip)
 * Install dependencies: <code>apt-get install mono-complete screen mosquitto mosquitto-clients</code>
 * Install [pigpio](http://abyz.co.uk/rpi/pigpio/download.html) library
 
