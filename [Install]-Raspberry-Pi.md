@@ -11,4 +11,6 @@ It will generate an **admin** user and ask you for a password. When the process 
 ### Using another MQTT broker
 If you already have an MQTT broker and you want to use it, just add the `--nomosquitto` argument and the script will ask you for an MQTT broker address, username and password.
 
+***
+
 _Make sure port 8080 and 1883 are open_
